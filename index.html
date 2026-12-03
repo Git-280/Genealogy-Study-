@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Powers Ancestral Line — Research Report, 3 December 2026</title>
+  <meta name="description" content="Progress report on the Powers paternal line, prepared for family review. Each statement is limited to a named record.">
+  <style>
+    :root {
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --rule: #d9d1c3;
+      --paper: #f7f4ee;
+      --card: #fffdf9;
+      --accent: #3d4f3a;
+      --accent-soft: #e7eee4;
+      --warn: #6b4a1b;
+      --warn-soft: #f4ead6;
+      --gap: #6b3a32;
+      --gap-soft: #f6e8e4;
+      --max: 46rem;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: 1.125rem;
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    header.report {
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+    }
+
+    .kicker {
+      margin: 0 0 0.4rem;
+      color: var(--accent);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 0.78rem;
+      font-weight: 650;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: 2.15rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    h2 {
+      margin: 2.4rem 0 0.8rem;
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    h3 {
+      margin: 1.4rem 0 0.4rem;
+      font-size: 1.05rem;
+      font-weight: 650;
+    }
+
+    p { margin: 0.75rem 0; }
+
+    ol.tests { padding-left: 1.3rem; }
+    ol.tests li { margin: 0.45rem 0; }
+
+    nav.contents {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 8px;
+      margin: 1.5rem 0 0;
+      padding: 1rem 1.15rem 1.1rem;
+    }
+
+    nav.contents h2 {
+      margin: 0 0 0.5rem;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    nav.contents ol {
+      margin: 0;
+      padding-left: 1.25rem;
+    }
+
+    nav.contents li { margin: 0.2rem 0; }
+
+    nav.contents a {
+      color: var(--ink);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.15em;
+    }
+
+    .table-scroll { overflow-x: auto; margin: 1rem 0; }
+
+    table {
+      border-collapse: collapse;
+      font-size: 0.95rem;
+      line-height: 1.4;
+      min-width: 40rem;
+      width: 100%;
+    }
+
+    th, td {
+      border-bottom: 1px solid var(--rule);
+      padding: 0.55rem 0.6rem 0.55rem 0;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 0.75rem;
+      font-weight: 650;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    td.num, th.num { width: 2.4rem; font-variant-numeric: tabular-nums; }
+
+    article.person {
+      border-top: 1px solid var(--rule);
+      margin-top: 2.2rem;
+      padding-top: 0.4rem;
+    }
+
+    article.person h2 { margin-top: 1.2rem; }
+
+    .role {
+      margin: -0.2rem 0 0.8rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .panel {
+      border-radius: 8px;
+      margin: 1rem 0;
+      padding: 0.85rem 1rem 0.95rem;
+    }
+
+    .panel h3 { margin-top: 0; }
+
+    .panel p:last-child { margin-bottom: 0; }
+
+    .confirms { background: var(--accent-soft); }
+    .lacking { background: var(--gap-soft); }
+    .open { background: var(--warn-soft); }
+
+    .confirms h3 { color: var(--accent); }
+    .lacking h3 { color: var(--gap); }
+    .open h3 { color: var(--warn); }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+    }
+
+    @media (max-width: 640px) {
+      body { font-size: 1.05rem; }
+      h1 { font-size: 1.75rem; }
+      .wrap { padding-top: 1.5rem; }
+    }
+
+    @media print {
+      body { background: #fff; font-size: 11pt; }
+      .wrap { max-width: none; padding: 0; }
+      a { color: inherit; text-decoration: none; }
+      nav.contents { break-after: page; }
+      article.person { break-inside: avoid; }
+      .panel { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="report">
+      <p class="kicker">Research report</p>
+      <h1>The Powers ancestral line</h1>
+      <p class="meta">Prepared for family review · 3 December 2026</p>
+    </header>
+
+    <p>This is a progress report, written in the form professional genealogists use for a client. Each person has an Ahnentafel number. A father’s number is double his child’s. A mother’s number is that number plus one. Number 1 is the living person who asked for the research. Living people are omitted. No birth date, address, or Social Security number is given.</p>
+
+    <p>A statement below is limited to what a named record says. A date that appears only on the family tree is labeled as such. Nothing in this report is a finished proof. The later audit will rate each person and each parent link. This sample stops at the paternal line that has been examined. The other grandparents, and the generations above these, are not in it.</p>
+
+    <nav class="contents" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#method">How the research is done and checked</a></li>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#p2">2. Bobby Mack Powers Sr.</a></li>
+        <li><a href="#p3">3. Polly Ann McCulloch</a></li>
+        <li><a href="#p4">4. Mack Amon Powers</a></li>
+        <li><a href="#p5">5. Nellie Mae Meeks</a></li>
+        <li><a href="#p8">8. Mark Bird Powers</a></li>
+        <li><a href="#p9">9. Agnes Rains Powers</a></li>
+        <li><a href="#p16">16. John Thomas Powers</a></li>
+        <li><a href="#p17">17. Sarah Elizabeth Bird</a></li>
+        <li><a href="#p32">32. William J. Powers</a></li>
+        <li><a href="#p33">33. Jane Williams</a></li>
+        <li><a href="#review">What the cousins are asked to review</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="method">How the research is done and checked</h2>
+
+    <p>The work follows the Genealogical Proof Standard used by the Board for Certification of Genealogists. Five tests apply to every conclusion.</p>
+
+    <ol class="tests">
+      <li>The likely records are searched, including searches that find nothing. A first hint is not the end of the search.</li>
+      <li>Each fact names the record it came from.</li>
+      <li>Records are compared. A certificate, a census, and an obituary are weighed by who gave the information and how close they were to the event.</li>
+      <li>A disagreement is written down. It is not smoothed over by picking the date or the name that is wanted.</li>
+      <li>The conclusion is written in a report like this one, where a cousin can see what is known and what is not.</li>
+    </ol>
+
+    <p>A person is treated as identified when at least two independent records put him or her at a consistent age and place, and the records share a family name: the same spouse, the same child, or the same parent. One census is not enough. A shared surname, or the same county, is not enough. Another person’s online tree is a lead, not proof.</p>
+
+    <p>A parent link rests on a record that states the relationship. A birth, marriage, or death record that names the parent does that. So does a census from 1880 or later that says “son” or “wife.” A census before 1880 only lists who lived in the house, so that one needs a second record, such as a deed, a tax list, a probate, or a marriage.</p>
+
+    <p>Before a record is attached to the tree, it has to fit the person already there. A shorter name is not written over a fuller one. A year, or the word “about,” is not written over a full date. A new person is not created from one index. When a record and the tree disagree, the record may be cited and the tree is left as it was until a written comparison decides the question. That is why Thomas Powers is named in this report and William J. Powers is still the father on the tree.</p>
+
+    <p>The check is made in two passes. The first pass only gathers records that pass the tests above. The second pass rates each person, each fact, and each parent link. This sample is the first pass. The ratings are not assigned yet.</p>
+
+    <h2 id="summary">Summary</h2>
+
+    <p>The line from the father back to the 2nd great-grandfather is the line under study. Three people on it have a record set that can be discussed with the family. Three are names on the tree whose own records have not been opened. One father, at the top of the line, is an unresolved conflict.</p>
+
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th class="num">No.</th>
+            <th>Person</th>
+            <th>Relationship</th>
+            <th>Standing in this report</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="num">2</td>
+            <td>Bobby Mack Powers Sr.</td>
+            <td>Father</td>
+            <td>Birth, death, and parents are stated on his death certificate.</td>
+          </tr>
+          <tr>
+            <td class="num">3</td>
+            <td>Polly Ann McCulloch</td>
+            <td>Mother</td>
+            <td>An obituary states the outline of her life. Her certificate has not been read.</td>
+          </tr>
+          <tr>
+            <td class="num">4</td>
+            <td>Mack Amon Powers</td>
+            <td>Paternal grandfather</td>
+            <td>Named as the father on his son’s certificate. His own birth and death records have not been opened.</td>
+          </tr>
+          <tr>
+            <td class="num">5</td>
+            <td>Nellie Mae Meeks</td>
+            <td>Paternal grandmother</td>
+            <td>Named as the mother on her son’s certificate. Her own records have not been opened.</td>
+          </tr>
+          <tr>
+            <td class="num">8</td>
+            <td>Mark Bird Powers</td>
+            <td>Father of no. 4</td>
+            <td>Census and a 1962 obituary agree on his life in McLennan and Bosque counties. The census that places him in his parents’ house indexes his father under another given name.</td>
+          </tr>
+          <tr>
+            <td class="num">9</td>
+            <td>Agnes Rains Powers</td>
+            <td>Mother of no. 4</td>
+            <td>On the tree as the wife of no. 8. Her profile, marriage license, and death certificate have not been read.</td>
+          </tr>
+          <tr>
+            <td class="num">16</td>
+            <td>John Thomas Powers</td>
+            <td>Father of no. 8</td>
+            <td>His 1928 death certificate, marriage, and censuses are in the tree. The certificate names his father as Thomas Powers.</td>
+          </tr>
+          <tr>
+            <td class="num">17</td>
+            <td>Sarah Elizabeth Bird</td>
+            <td>Mother of no. 8</td>
+            <td>Her 1937 death certificate names her parents. The censuses of her life are cited.</td>
+          </tr>
+          <tr>
+            <td class="num">32</td>
+            <td>William J. Powers</td>
+            <td>Listed father of no. 16</td>
+            <td>On the tree. No record examined in this project identifies him as the father of no. 16.</td>
+          </tr>
+          <tr>
+            <td class="num">33</td>
+            <td>Jane Williams</td>
+            <td>Mother of no. 16</td>
+            <td>Named on her son’s death certificate. Marriage indexes and Georgia and Texas censuses are cited.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Two record images are filed with the project: the 2023 death certificate of no. 2, held by the family and kept off the public tree, and the 13 August 1962 obituary of no. 8. The older certificates and censuses are cited on the tree. Their images are not yet in the project folder.</p>
+
+    <article class="person" id="p2">
+      <h2>2. Bobby Mack Powers Sr.</h2>
+      <p class="role">Father of no. 1. Husband of no. 3. Son of no. 4 and no. 5.</p>
+      <p>Bobby Mack Powers Sr. was born 1 August 1934 in McLennan County, Texas, and died 21 July 2023 in Plano, Collin County, Texas. He was 88. The certificate describes him as male and widowed. Death was at 2:34 p.m. at his home. The county of death is Collin. Cremation was at Hughes Cremation Center in Dallas, and the funeral facility was Hughes Family Tribute Center in Dallas. The certificate gives the immediate cause as malignant melanoma. His son was the informant.</p>
+      <p>The certificate names his father as Mack Amon Powers and his mother, under her name before her first marriage, as Nellie Mae Meeks.</p>
+      <p>He married Polly Ann McCulloch on 23 December 1954. The county of that marriage is not yet known.</p>
+      <div class="panel confirms">
+        <h3>What confirms this</h3>
+        <p>One record: the family’s certified copy of his Texas death certificate. It is the authority used here for his birth date, his death, and the names of his parents. It is a weak authority for the births of those parents, because the informant was reporting an earlier generation.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>His birth certificate has not been gathered. Births of 1934 are not yet public. The marriage license has not been read, so the county of the 1954 marriage is unknown. No census of his household has been attached in this project. The certificate image shows a Social Security number and a street address, so it is kept in the family file and is not on the public tree.</p>
+      </div>
+    </article>
+
+    <article class="person" id="p3">
+      <h2>3. Polly Ann McCulloch</h2>
+      <p class="role">Mother of no. 1. Wife of no. 2.</p>
+      <p>An obituary states that Polly Ann McCulloch was born 6 May 1933 in Huntsville, Texas, the daughter of Horace and Arbelle McCulloch. It states that she married Bobby Mack Powers Sr. on 23 December 1954 and died 12 December 2017.</p>
+      <div class="panel confirms">
+        <h3>What confirms this</h3>
+        <p>The obituary is the only account read for this report. An obituary is a lead until the death certificate, or a record made near the birth, is read.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>Her death certificate has not been ordered or read. Texas deaths of 2017 are not public copies until 2042. Her birth record has not been gathered. The county of the marriage is the same gap as under no. 2. Horace and Arbelle McCulloch are not treated as proved parents. No McCulloch line is built from the funeral account.</p>
+      </div>
+    </article>
+
+    <article class="person" id="p4">
+      <h2>4. Mack Amon Powers</h2>
+      <p class="role">Father of no. 2. Son, on the tree, of no. 8 and no. 9.</p>
+      <p>The tree lists Mack Amon Powers as born 19 November 1906 in Denison, Grayson County, Texas, and died 9 January 1988. The death place on the tree is Plano. The county of that death has not been read from a certificate, so it is not chosen here between Collin and Denton.</p>
+      <p>His son’s 2023 death certificate names Mack Amon Powers as the father. A 1962 obituary of Mark Bird Powers names a son, Mack A. Powers, of Tyler. A 1920 census index, read and not attached, lists a son Mcamon Powers, age 13, in the household of M. B. Powers and Agnes Powers in Bosque County. The age fits a man born in November 1906. The given name on that index is a misreading, and the index was not saved.</p>
+      <div class="panel confirms">
+        <h3>What confirms this</h3>
+        <p>His name as the father of Bobby Mack Powers Sr. is on his son’s death certificate. His place as a son of Mark Bird Powers is stated in the 1962 obituary.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>No birth record, delayed birth, or death certificate of Mack Amon Powers has been opened. The 19 November 1906 birth and the Denison place are tree entries, not a record read for this report. His own hints on the tree have not been reviewed. The 1920 census that appears to list him was left unsaved because the index spells his name Mcamon. Agnes Rains is not yet named as his mother by a saved record.</p>
+      </div>
+    </article>
+
+    <article class="person" id="p5">
+      <h2>5. Nellie Mae Meeks</h2>
+      <p class="role">Mother of no. 2. Wife of no. 4.</p>
+      <p>Nellie Mae Meeks is named on her son’s 2023 death certificate as his mother, under her name before her first marriage. The tree lists her as born in 1912 and died in 1991. Those years have not been read from a record in this project. Her birth county is not known.</p>
+      <div class="panel confirms">
+        <h3>What confirms this</h3>
+        <p>One record names her: her son’s death certificate. That record does not give her birth, her death, or her parents.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>Her profile has not been opened. No birth, marriage, or death record of her own has been read. Her parents are unknown. No courthouse can be named until a record gives a county.</p>
+      </div>
+    </article>
+
+    <article class="person" id="p8">
+      <h2>8. Mark Bird Powers</h2>
+      <p class="role">Father of no. 4, on the tree and in the 1962 obituary. Husband of no. 9, on the tree. Son of no. 17 in the 1900 census. The 1900 census indexes his father under a different given name.</p>
+      <p>The tree lists Mark Bird Powers as born 4 September 1880 in McLennan County, Texas, and died 11 August 1962 in Waco, McLennan County, Texas, with burial at Tyler Memorial Park. Those dates were left in place. They were not replaced by a year-only index.</p>
+      <p>In 1900 he was Mark B. Powers, age 19, born September 1880 in Texas, single, a farmer, living in Justice Precinct 3, McLennan County, in the household of his mother Sarah Powers and a father indexed as Jim Powers. The 1950 census of him in Waco was already on his profile.</p>
+      <p>A 1920 census index, read and not attached, lists M. B. Powers, age 39, born about 1881, a married farmer renting a farm on Kopperl and Eulogy Road in Justice Precinct 4, Bosque County. His wife on that index is Agnes Powers, age 36, born in Mississippi. The index was not saved. The initials and the birth year are poorer than the name and date already on the profile.</p>
+      <p>The <em>Tyler Morning Telegraph</em> of 13 August 1962, page 8, printed “Powers Rites Set For Today.” Mark Bird Powers, a former Tylerite and a native of the Waco area, died at 4:10 p.m. Saturday in Waco, age 81. Saturday was 11 August 1962. Funeral services were at 1 p.m. Monday at Compton Funeral Home in Waco. Graveside services were at 5 p.m. Monday at Tyler Memorial Park. Rev. Frank Bartos officiated in Waco. Rev. Lee Riley officiated at the grave.</p>
+      <p>The obituary names three sons, all of Tyler: J. G. (Doc) Powers, Mack A. Powers, and R. B. Powers. It names one daughter, Mrs. Mary Frazier of Waco. It names two brothers, Howard T. Powers of Tyler and Johnny Powers of Center, and two sisters, Mrs. Thelma Dunagan of Dallas and Mrs. Myrtle Evetts of Tyler. It names seven grandchildren and seven great-grandchildren. It does not name his parents or his wife.</p>
+      <p>The tree lists four children: Mary Elizabeth (Bess) Fagan, Mack Amon Powers, Mary Eloise Peck, and Rayburn Burnett Powers. The obituary’s J. G. (Doc) Powers and Mrs. Mary Frazier are not reconciled with those four names in this report. No one was added from the obituary.</p>
+      <div class="panel confirms">
+        <h3>What confirms this</h3>
+        <p>The 1900 census and the 1962 obituary agree that he was born about September 1880, lived in the Waco area, and died in Waco on 11 August 1962. The 1900 census names his mother as Sarah. The obituary names Mack A. Powers as his son.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>His own 1962 death certificate has not been read as his. A death-certificate image already linked on his profile opened, in an earlier look, on a son’s 1979 certificate. The 1920, 1930, and 1940 censuses, the World War II draft card, and the McLennan County marriage to Agnes L. Rains are still unread or unsaved. The 1900 census indexes his father as Jim Powers, age 51, born May 1849 in Georgia. The tree names that father John Thomas Powers, born 28 May 1849 in Georgia. Jim was not created, and the father’s name on the profile was not changed. Until the census handwriting is accepted, or another record states the father’s name, the link from Mark Bird Powers to John Thomas Powers is not finished.</p>
+      </div>
+    </article>
+
+    <article class="person" id="p9">
+      <h2>9. Agnes Rains Powers</h2>
+      <p class="role">Wife of no. 8 on the tree. Mother of no. 4 on the tree. Not yet documented in this report.</p>
+      <p>The tree lists Agnes Rains Powers as born in 1883 and died in 1953, the wife of Mark Bird Powers. A marriage index is expected under M. B. Powers and Agnes L. Rains in McLennan County, about 1903. That index has not been opened. The 1920 census index described under no. 8 names a wife Agnes, born in Mississippi. Her profile was not opened, so the birthplace on that profile is not reported here as a fact.</p>
+      <div class="panel confirms">
+        <h3>What confirms this</h3>
+        <p>Nothing gathered for this report is enough to fix her birth, her death, her maiden name on a license, or her parents.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>Her profile, her death certificate, and the marriage license. A parent search waits until one of those names a father or a county. Her name is not shortened, and a longer middle name used in a son’s obituary is not written over the profile until both spellings are noted.</p>
+      </div>
+    </article>
+
+    <article class="person" id="p16">
+      <h2>16. John Thomas Powers</h2>
+      <p class="role">Father of no. 8 on the tree. Husband of no. 17. Son, on his death certificate, of Thomas Powers and no. 33.</p>
+      <p>The tree lists John Thomas Powers as born 28 May 1849 in Georgia and died 6 May 1928 in Waco. His Texas death certificate names his father as Thomas Powers, born in Georgia, and his mother as Jane Williams, born in Georgia. The informant is written as Mrs. J. J. Powers or Mrs. J. T. Powers of Waco. Sarah Elizabeth Bird was living in 1928, so the informant may be his widow. That has not been decided. The certificate gives his occupation as carpenter and his burial as Greenwood Cemetery on 7 May 1928. A stone date of 5 May 1928 is also noted. Both dates are kept. Neither was erased to match the other.</p>
+      <p>Also cited on his profile are the censuses, a marriage of 19 October 1876 in McLennan County, an 1886–1887 Waco directory, a newspaper index of 25 April 1885, a death index, an obituary index, and member photographs. A Cherokee County marriage index of the same day was kept as a citation. It was not allowed to move the marriage out of McLennan County. Six later hints on his profile have not been opened.</p>
+      <div class="panel confirms">
+        <h3>What confirms this</h3>
+        <p>The death certificate is the direct statement of his parents’ names. The marriage and the censuses support his life in McLennan County with Sarah Elizabeth Bird.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>The marriage license image, as distinct from the index. The identity of the informant. Any record that says his father was William J. Powers. The father named on the certificate, Thomas Powers, was not added to the tree. County tax, probate, and deed searches for that father have not been started. The six unopened hints are unread.</p>
+      </div>
+    </article>
+
+    <article class="person" id="p17">
+      <h2>17. Sarah Elizabeth Bird</h2>
+      <p class="role">Mother of no. 8 in the 1900 census. Wife of no. 16.</p>
+      <p>The tree lists Sarah Elizabeth Bird as born 17 June 1858 in McLennan County, Texas, and died 19 July 1937 in Waco. Her 1937 death certificate names her father as Mark B. Bird, born in North Carolina, and her mother as Elizabeth Stephens, born in Texas. The informant was M. B. Powers. The certificate gives a residence of 2219 North 5th and burial at Greenwood. The county of her mother’s birth in Texas is not on the certificate, and the North Carolina county of her father’s birth is not on it.</p>
+      <p>Censuses of 1860, 1870, 1880, 1900, 1910, 1920, and 1930 are cited. The marriage of 19 October 1876 remains McLennan County. Newspaper indexes of 21 July 1937 and 9 April 1894 are citations. The clipping images are not filed. The 1900 census lists her as the wife, and Mark B. Powers as her son.</p>
+      <div class="panel confirms">
+        <h3>What confirms this</h3>
+        <p>The death certificate states her parents’ names and her death in Waco. The 1900 census states that Mark Bird Powers was her son.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>The census images in the project folder. The newspaper pages. A county in North Carolina for her father, and a county in Texas for her mother. Those counties are not supplied by a compiled family book. Her parents, numbers 34 and 35, are the next generation and are outside this sample.</p>
+      </div>
+    </article>
+
+    <article class="person" id="p32">
+      <h2>32. William J. Powers, the father listed on the tree</h2>
+      <p class="role">Listed as the father of no. 16. Not confirmed.</p>
+      <p>The tree lists William J. Powers as born 2 September 1828 in South Carolina and died 5 September 1865. No South Carolina county is known. The parents on his profile, John R. Powers and Letticia, are not confirmed. A Beaufort National Cemetery card on the profile does not match this death date. No record read in this project identifies William J. Powers as the father of John Thomas Powers.</p>
+      <p>The 1928 certificate of no. 16 names the father Thomas Powers. Census and marriage records gathered beside this question describe a Thomas J. Powers, married 17 December 1843 in Muscogee County, Georgia, to Jane Williams, and later in Muscogee and Chattahoochee counties. A Waco newspaper item of 13 December 1884 says that J. T. Powers, 65, died the day before. Thomas was not added. William J. Powers was not removed and was not rewritten as Thomas.</p>
+      <div class="panel open">
+        <h3>What confirms this</h3>
+        <p>Nothing examined here confirms William J. Powers as the father.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>A proof argument, written after the tax, probate, and deed searches, deciding whether the father was William J. Powers, Thomas Powers, or a man still unidentified. Until that argument exists, both names stay on the page and neither replaces the other.</p>
+      </div>
+    </article>
+
+    <article class="person" id="p33">
+      <h2>33. Jane Williams</h2>
+      <p class="role">Mother of no. 16, named on his 1928 death certificate.</p>
+      <p>The tree lists Jane Williams as born in 1819 in Tattnall County, Georgia, and died 12 December 1895 in McLennan County, Texas. Her son’s death certificate says his mother was Jane Williams, born in Georgia, and does not give the county or the day. Marriage indexes give a marriage to Thomas, or Thomas J., Powers on 17 December 1843 in Muscogee County, Georgia, with a license date noted as 27 November 1843. She is in the 1850 census in McNorton’s District, Muscogee County, and in the 1860 census at Cusseta, Chattahoochee County. An 1880 census is also cited. Other people’s trees were left unsaved.</p>
+      <div class="panel confirms">
+        <h3>What confirms this</h3>
+        <p>Her son’s death certificate names her as his mother. The marriage indexes and the 1850 and 1860 censuses are the records that place a Jane with a Powers husband in those Georgia counties. The Tattnall County birth and the 12 December 1895 death are the dates kept on her profile. They were not replaced by a census “about” year.</p>
+      </div>
+      <div class="panel lacking">
+        <h3>What is lacking</h3>
+        <p>The marriage-license image and the names of the witnesses. A record, other than the tree, that ties the 1819 Tattnall birth to the woman who married in Muscogee County. A death record of 1895. Texas did not keep statewide death certificates that early. A McLennan County probate or a Waco newspaper notice of December 1895 has not been searched.</p>
+      </div>
+    </article>
+
+    <h2 id="review">What the cousins are asked to review</h2>
+
+    <p>The family is asked to mark anything in these sketches that conflicts with a record, a Bible, or a personal knowledge of the people.</p>
+
+    <p>These points are the ones a correction would change:</p>
+
+    <ol class="tests">
+      <li>The parents of Bobby Mack Powers Sr. are Mack Amon Powers and Nellie Mae Meeks, as the 2023 certificate states.</li>
+      <li>Mack Amon Powers is a son of Mark Bird Powers, as the 1962 obituary states. Agnes Rains Powers is his mother on the tree, and that link is not yet on a record read for this report.</li>
+      <li>Mark Bird Powers died in Waco on 11 August 1962 and was buried at Tyler Memorial Park, as the newspaper states. His mother in the 1900 household is Sarah. His father’s name on that census index is Jim, and the tree says John Thomas.</li>
+      <li>John Thomas Powers’s death certificate names his father Thomas Powers and his mother Jane Williams. The tree still lists the father as William J. Powers. Both claims are open.</li>
+      <li>Polly Ann McCulloch’s parents are taken from an obituary only.</li>
+    </ol>
+
+    <p>A correction, a missing Bible entry, or a family copy of a birth, marriage, or death record can be sent back with the number of the person it concerns.</p>
+
+    <footer>
+      <p>Progress report, 3 December 2026. Living people, street addresses, and Social Security numbers are omitted. This page states what named records say. It is not a finished proof.</p>
+    </footer>
+  </div>
+</body>
+</html>
