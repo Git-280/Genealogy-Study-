@@ -2,11 +2,11 @@
 
 **The Powers ancestral line**
 **Prepared for family review**
-**3 December 2026**
+**3 December 2026. Revised the same day after the certificates and censuses below were read.**
 
 This is a progress report, written in the form professional genealogists use for a client. Each person has an Ahnentafel number. A father’s number is double his child’s. A mother’s number is that number plus one. Number 1 is the living person who asked for the research. Living people are omitted. No birth date, address, or Social Security number is given.
 
-A statement below is limited to what a named record says. A date that appears only on the family tree is labeled as such. Nothing in this report is a finished proof. The later audit will rate each person and each parent link. This sample stops at the paternal line that has been examined. The other grandparents, and the generations above these, are not in it.
+A statement below is limited to what a named record says. A date that appears only on the family tree is labeled as such. Nothing in this report is a finished proof. The later audit will rate each person and each parent link. The life sketches are the paternal line that has been examined. The numbered chart below is the whole five-generation chart. A blank number is a person not yet named.
 
 ---
 
@@ -32,22 +32,181 @@ The check is made in two passes. The first pass only gathers records that pass t
 
 ## Summary
 
-The line from the father back to the 2nd great-grandfather is the line under study. Three people on it have a record set that can be discussed with the family. Three are names on the tree whose own records have not been opened. One father, at the top of the line, is an unresolved conflict.
+The line from the father back to the 2nd great-grandfather is the line under study. The certificates and censuses read on 3 December 2026 are included below. They have been read. They have not yet been attached to the tree, because several indexes use a shorter name or a misreading. One father, at the top of the line, is still an unresolved conflict.
 
 | No. | Person | Relationship | Standing in this report |
 |---|---|---|---|
 | 2 | Bobby Mack Powers Sr. | Father | Birth, death, and parents are stated on his death certificate. |
 | 3 | Polly Ann McCulloch | Mother | An obituary states the outline of her life. Her certificate has not been read. |
-| 4 | Mack Amon Powers | Paternal grandfather | Named as the father on his son’s certificate. His own birth and death records have not been opened. |
-| 5 | Nellie Mae Meeks | Paternal grandmother | Named as the mother on her son’s certificate. Her own records have not been opened. |
-| 8 | Mark Bird Powers | Father of no. 4 | Census and a 1962 obituary agree on his life in McLennan and Bosque counties. The census that places him in his parents’ house indexes his father under another given name. |
-| 9 | Agnes Rains Powers | Mother of no. 4 | On the tree as the wife of no. 8. Her profile, marriage license, and death certificate have not been read. |
+| 4 | Mack Amon Powers | Paternal grandfather | Named as a son in his parents’ 1930 household and as a head of household in 1940. No 1906 birth certificate was found. His 1988 death is later than the certificates on Ancestry. |
+| 5 | Nellie Mae Meeks | Paternal grandmother | Named as the mother on her son’s certificate, and as Mack Powers’s wife in the 1940 census. That census says she was born about 1912 in Texas. Her birth county and her parents are still unknown. |
+| 8 | Mark Bird Powers | Father of no. 4 | His 1962 death certificate, 1942 draft card, marriage return, and the 1930 and 1940 censuses have been read. The certificate names his father as J. T. Powers and his mother as Sallie Bird. |
+| 9 | Agnes Rains Powers | Mother of no. 4 | Her 1953 death certificate and the 1903 marriage return have been read. The certificate names her parents. |
 | 16 | John Thomas Powers | Father of no. 8 | His 1928 death certificate, marriage, and censuses are in the tree. The certificate names his father as Thomas Powers. |
 | 17 | Sarah Elizabeth Bird | Mother of no. 8 | Her 1937 death certificate names her parents. The censuses of her life are cited. |
 | 32 | William J. Powers | Listed father of no. 16 | On the tree. No record examined in this project identifies him as the father of no. 16. |
 | 33 | Jane Williams | Mother of no. 16 | Named on her son’s death certificate. Marriage indexes and Georgia and Texas censuses are cited. |
 
 Two record images are filed with the project: the 2023 death certificate of no. 2, held by the family and kept off the public tree, and the 13 August 1962 obituary of no. 8. The older certificates and censuses are cited on the tree. Their images are not yet in the project folder.
+
+---
+
+## The numbered chart
+
+This is the five-generation chart. Number 1 is the living person who asked for the research. Numbers 2 through 63 are the 62 ancestors through the 3rd great-grandparents. Together that is the chart meant by “all 64.” Number 64 would be a 4th great-grandfather, and that generation is not in this project.
+
+A father’s number is double his child’s. A mother’s number is the father’s number plus one. An arrow in the picture runs from parent to child. A name appears only when a record or the tree already uses it. The McCulloch, Smith, Foster, Robinett, Meeks, and Spencer names are on the tree. Those profiles have not been checked record by record. Spellings are kept as the tree has them. The certificate of Agnes Rains Powers says E. L. Rains and Ellen Steiger. The tree says E.I. Rains and Ellen Lord Steiger. Both wordings stay. William J. Powers is the father listed on the tree and is not confirmed.
+
+```mermaid
+flowchart TD
+  n32["32 William J. Powers · listed, not confirmed"]
+  n33["33 Jane Williams"]
+  n34["34 Mark B. Bird"]
+  n35["35 Elizabeth Stephens"]
+  n50["50 Jacob Gipson / Gibson · on the tree"]
+  n52["52 Norris Foster · on the tree"]
+  n53["53 Rebecca Valentine · on the tree"]
+  n58["58 George Elliot Hunter · on the tree"]
+  n59["59 STEVENS Hunter · given name unreadable"]
+  n62["62 Andrew Clemments · on the tree"]
+  n63["63 Catherine Register · on the tree"]
+  n16["16 John Thomas Powers"]
+  n17["17 Sarah Elizabeth Bird"]
+  n18["18 E.I. Rains · tree"]
+  n19["19 Ellen Lord Steiger · tree"]
+  n22["22 J Z Spencer · on the tree"]
+  n23["23 Sarah Hester Spencer · on the tree"]
+  n24["24 Samuel David Mcculloch · on the tree"]
+  n25["25 Nancy Gipson Mcculloch · on the tree"]
+  n26["26 Charles Foster · on the tree"]
+  n27["27 Mary A UNL · on the tree"]
+  n28["28 John Stephen Smith · on the tree"]
+  n29["29 Arabella Elliott Hunter Drury · on the tree"]
+  n30["30 David W. Robinett · on the tree"]
+  n31["31 Elizabeth Robinett · on the tree"]
+  n8["8 Mark Bird Powers"]
+  n9["9 Agnes Rains Powers"]
+  n10["10 Truit Meeks · on the tree"]
+  n11["11 Appie Spencer Meeks · on the tree"]
+  n12["12 Samuel McColloch · on the tree"]
+  n13["13 Polly Ann Foster · on the tree"]
+  n14["14 James Hansford Smith · on the tree"]
+  n15["15 Emma Kate Robinett · on the tree"]
+  n4["4 Mack Amon Powers"]
+  n5["5 Nellie Mae Meeks"]
+  n6["6 Horace Chilton McCulloch · on the tree"]
+  n7["7 Arbelle Smith · on the tree"]
+  n2["2 Bobby Mack Powers Sr."]
+  n3["3 Polly Ann McCulloch"]
+  n1["1 living"]
+  n32 --> n16
+  n33 --> n16
+  n34 --> n17
+  n35 --> n17
+  n16 --> n8
+  n17 --> n8
+  n18 --> n9
+  n19 --> n9
+  n8 --> n4
+  n9 --> n4
+  n10 --> n5
+  n11 --> n5
+  n4 --> n2
+  n5 --> n2
+  n22 --> n11
+  n23 --> n11
+  n50 --> n25
+  n52 --> n26
+  n53 --> n26
+  n58 --> n29
+  n59 --> n29
+  n62 --> n31
+  n63 --> n31
+  n24 --> n12
+  n25 --> n12
+  n26 --> n13
+  n27 --> n13
+  n28 --> n14
+  n29 --> n14
+  n30 --> n15
+  n31 --> n15
+  n12 --> n6
+  n13 --> n6
+  n14 --> n7
+  n15 --> n7
+  n6 --> n3
+  n7 --> n3
+  n2 --> n1
+  n3 --> n1
+```
+
+The picture shows every person whose name is on a record or on the tree. Forty-one of the 62 ancestors have a name. These numbers are still blank because the tree has no parent in that place: 20, 21, 36 through 49, 51, 54, 55, 56, 57, 60, and 61. A blank is not a search. No record search starts until a record of the child names that parent. Tree names in this picture have not been checked record by record.
+
+### Parents and grandparents
+
+| No. | Person | Child of | Records still needed |
+|---|---|---|---|
+| 1 | Living. Omitted from the sketches. | 2 and 3 | None in this report. |
+| 2 | Bobby Mack Powers Sr. | 4 and 5 | Birth certificate. Marriage license, for the county. Attach the 1940 census that lists him under another spelling. |
+| 3 | Polly Ann McCulloch | 6 and 7 | Birth record. Death certificate, public in 2042. Marriage license, same gap as no. 2. |
+| 4 | Mack Amon Powers | 8 and 9 | A birth or delayed birth. The 1906 state index had none. Death certificate of 1988, which is past the Ancestry collection. His own hints, unread. |
+| 5 | Nellie Mae Meeks | 10 and 11 | A birth record that gives a county. Read the records behind the tree parents, Truit Meeks and Appie Spencer Meeks. Her death, listed as 1991, is past the Ancestry collection. |
+| 6 | Horace Chilton McCulloch. On the tree, 1887–1944. The obituary says Horace. | 12 and 13 | Read the records already attached to his profile. Do not treat the tree dates as finished. |
+| 7 | Arbelle Smith. On the tree, 1894–1947. The obituary says Arbelle McCulloch. | 14 and 15 | Read a record that names James Hansford Smith and Emma Kate Robinett as her parents. |
+
+### Great-grandparents
+
+| No. | Person | Child of | Records still needed |
+|---|---|---|---|
+| 8 | Mark Bird Powers | 16 and 17 | Attach the records already read. A record that spells his father’s name in full. The 1900 index still says Jim. |
+| 9 | Agnes Rains Powers | 18 and 19 | A Mississippi county for her birth. The tree names differ from the certificate. Do not start a parent search until a record names that county. |
+| 10 | Truit Meeks. On the tree as the father of no. 5, 1889–1957. | 20 and 21 | Read his profile. The tree lists no parents. |
+| 11 | Appie Spencer Meeks. On the tree as the mother of no. 5, 1895–1962. | 22 and 23 | Read a record that names her parents. |
+| 12 | Samuel McColloch. On the tree as the father of no. 6. Spelled McColloch there. | 24 and 25 | Read his profile before using the name or the dates. |
+| 13 | Polly Ann Foster. On the tree as the mother of no. 6. | 26 and 27 | Read her profile before using the name or the dates. |
+| 14 | James Hansford Smith. On the tree as the father of no. 7. | 28 and 29 | Read his profile before using the name or the dates. |
+| 15 | Emma Kate Robinett. On the tree as the mother of no. 7. The tree prints the name in capitals. | 30 and 31 | Read her profile before using the name or the dates. |
+
+### 2nd great-grandparents
+
+| No. | Person | Child of | Records still needed |
+|---|---|---|---|
+| 16 | John Thomas Powers | 32 and 33 | Marriage-license image. The six unopened hints. Tax, probate, and deeds for his father. |
+| 17 | Sarah Elizabeth Bird | 34 and 35 | Census images in the project folder. Newspaper pages of 21 July 1937 and 9 April 1894. |
+| 18 | E. L. Rains on no. 9’s certificate. The tree says E.I. Rains, born 1858, with no death and no parents. | 36 and 37 | A county in Mississippi. The initial L and the initial I are not treated as the same man until a record says so. |
+| 19 | Ellen Steiger on no. 9’s certificate. The tree says Ellen Lord Steiger, 1863–1938, with no parents. | 38 and 39 | A county in Mississippi, and a record that includes or omits the middle name Lord. |
+| 20 | Not on the tree. Father of no. 10. | 40 and 41 | None until a record of no. 10 names him. |
+| 21 | Not on the tree. Mother of no. 10. | 42 and 43 | None until a record of no. 10 names her. |
+| 22 | J Z Spencer. On the tree as the father of no. 11. No dates on his card. | 44 and 45 | Read his profile before using the initials. |
+| 23 | Sarah Hester Spencer. On the tree as the mother of no. 11, 1855–1924. | 46 and 47 | Read her profile before using the name or the dates. |
+| 24 | Samuel David Mcculloch. On the tree as the father of no. 12. Death 1847. No birth on his card. | 48 and 49 | Read his profile before using the name. |
+| 25 | Nancy Gipson Mcculloch. On the tree as the mother of no. 12, 1817–1875. | 50 and 51 | Read her profile. The tree names a father and no mother. |
+| 26 | Charles Foster. On the tree as the father of no. 13, 1816–1881. | 52 and 53 | Read his profile before using the name or the dates. |
+| 27 | Mary A UNL. On the tree as the mother of no. 13, born 1824. The surname is entered as UNL. No parents on the tree. | 54 and 55 | Read her profile before treating UNL as a surname. |
+| 28 | John Stephen Smith. On the tree as the father of no. 14, 1809–1859. No parents on the tree. | 56 and 57 | Read his profile before using the name or the dates. |
+| 29 | Arabella Elliott Hunter Drury. On the tree as the mother of no. 14, 1825–1879. | 58 and 59 | Read her profile. Her mother’s given name on the tree is not readable. |
+| 30 | David W. Robinett. On the tree as the father of no. 15, 1810–1875. No parents on the tree. | 60 and 61 | Read his profile before using the name or the dates. |
+| 31 | Elizabeth Robinett. On the tree as the mother of no. 15, born 1818. | 62 and 63 | Read her profile. Her death is not on the card. The tree spells her father’s surname Clemments. |
+
+### 3rd great-grandparents
+
+| No. | Person | Child of | Records still needed |
+|---|---|---|---|
+| 32 | William J. Powers. Listed. Not confirmed. | Outside this chart | A proof argument after the tax, probate, and deed searches. He is not removed, and Thomas Powers is not put in his place, until that argument is written. |
+| 33 | Jane Williams | Outside this chart | Marriage-license image and witnesses. A record tying the 1819 Tattnall birth to the Muscogee marriage. A death record or probate of 1895. |
+| 34 | Mark B. Bird. Named on no. 17’s certificate as born in North Carolina. | Outside this chart | A North Carolina county. A compiled book does not supply it. |
+| 35 | Elizabeth Stephens. Named on no. 17’s certificate as born in Texas. | Outside this chart | A Texas county, and her parents. |
+| 36–49 | Not on the tree. | Outside this chart | None until a record names the child above each pair. |
+| 50 | Jacob Gipson / Gibson. On the tree as the father of no. 25, 1800–1857. | Outside this chart | Read his profile. The tree enters the surname both ways. |
+| 51 | Not on the tree. Mother of no. 25. | Outside this chart | None until a record of no. 25 names her. |
+| 52 | Norris Foster. On the tree as the father of no. 26, 1792–1845. | Outside this chart | Read his profile before using the name or the dates. |
+| 53 | Rebecca Valentine. On the tree as the mother of no. 26, 1798–1852. | Outside this chart | Read her profile before using the name or the dates. |
+| 54–57 | Not on the tree. | Outside this chart | None until a record names nos. 27 and 28’s parents. |
+| 58 | George Elliot Hunter. On the tree as the father of no. 29, 1797–1853. | Outside this chart | Read his profile before using the name or the dates. |
+| 59 | Mother of no. 29. The tree’s given name is not a readable name. The surname is entered as STEVENS Hunter. Born 18 June 1798. Died 24 September 1853. | Outside this chart | Read her profile before using the surname. |
+| 60–61 | Not on the tree. Parents of no. 30. | Outside this chart | None until a record of no. 30 names them. |
+| 62 | Andrew Clemments. On the tree as the father of no. 31, 1784–1850. | Outside this chart | Read his profile. The surname is spelled Clemments. |
+| 63 | Catherine Register. On the tree as the mother of no. 31, 1796–1850. The tree prints the name in capitals. | Outside this chart | Read her profile before using the name or the dates. |
 
 ---
 
@@ -63,7 +222,7 @@ He married Polly Ann McCulloch on 23 December 1954. The county of that marriage 
 
 **What confirms this.** One record: the family’s certified copy of his Texas death certificate. It is the authority used here for his birth date, his death, and the names of his parents. It is a weak authority for the births of those parents, because the informant was reporting an earlier generation.
 
-**What is lacking.** His birth certificate has not been gathered. Births of 1934 are not yet public. The marriage license has not been read, so the county of the 1954 marriage is unknown. No census of his household has been attached in this project. The certificate image shows a Social Security number and a street address, so it is kept in the family file and is not on the public tree.
+**What is lacking.** His birth certificate has not been gathered. The marriage license has not been read, so the county of the 1954 marriage is unknown. The 1940 census of his parents’ household in Waco lists a son of his age under the index name Robby Mae Powers. That census was read and not attached. The certificate image shows a Social Security number and a street address, so it is kept in the family file and is not on the public tree.
 
 ---
 
@@ -75,7 +234,7 @@ An obituary states that Polly Ann McCulloch was born 6 May 1933 in Huntsville, T
 
 **What confirms this.** The obituary is the only account read for this report. An obituary is a lead until the death certificate, or a record made near the birth, is read.
 
-**What is lacking.** Her death certificate has not been ordered or read. Texas deaths of 2017 are not public copies until 2042. Her birth record has not been gathered. The county of the marriage is the same gap as under no. 2. Horace and Arbelle McCulloch are not treated as proved parents. No McCulloch line is built from the funeral account.
+**What is lacking.** Her death certificate has not been ordered or read. Texas deaths of 2017 are not public copies until 2042. Her birth record has not been gathered. The county of the marriage is the same gap as under no. 2. The obituary names Horace and Arbelle McCulloch. The tree names Horace Chilton McCulloch and Arbelle Smith, and it continues their parents. That line is on the chart as tree entries. It is not treated as proved.
 
 ---
 
@@ -85,11 +244,11 @@ An obituary states that Polly Ann McCulloch was born 6 May 1933 in Huntsville, T
 
 The tree lists Mack Amon Powers as born 19 November 1906 in Denison, Grayson County, Texas, and died 9 January 1988. The death place on the tree is Plano. The county of that death has not been read from a certificate, so it is not chosen here between Collin and Denton.
 
-His son’s 2023 death certificate names Mack Amon Powers as the father. A 1962 obituary of Mark Bird Powers names a son, Mack A. Powers, of Tyler. A 1920 census index, read and not attached, lists a son Mcamon Powers, age 13, in the household of M. B. Powers and Agnes Powers in Bosque County. The age fits a man born in November 1906. The given name on that index is a misreading, and the index was not saved.
+His son’s 2023 death certificate names Mack Amon Powers as the father. A 1962 obituary of Mark Bird Powers names a son, Mack A. Powers, of Tyler. A 1920 census index, read and not attached, lists a son Mcamon Powers, age 13, in the household of M. B. Powers and Agnes Powers in Bosque County. The 1930 census of that same household lists a son Mcamon Powers, age 22. The 1940 census lists Mack Powers, age 32, married, as the head of the household next to Bird and Agnes Powers in Waco. His 1942 role as the person named on his father’s draft card is under the initials M. A. Powers. A search of Texas birth certificates for Mack Powers, born in 1906, returned no certificate. A wider hit, J. M. Power of El Paso in 1907, is a different child.
 
-**What confirms this.** His name as the father of Bobby Mack Powers Sr. is on his son’s death certificate. His place as a son of Mark Bird Powers is stated in the 1962 obituary.
+**What confirms this.** His name as the father of Bobby Mack Powers Sr. is on his son’s death certificate. His place as a son of Mark Bird Powers and Agnes Powers is stated by the 1920, 1930, and 1940 censuses and by the 1962 obituary. The census spellings Mcamon and Mack were not written over Mack Amon Powers.
 
-**What is lacking.** No birth record, delayed birth, or death certificate of Mack Amon Powers has been opened. The 19 November 1906 birth and the Denison place are tree entries, not a record read for this report. His own hints on the tree have not been reviewed. The 1920 census that appears to list him was left unsaved because the index spells his name Mcamon. Agnes Rains is not yet named as his mother by a saved record.
+**What is lacking.** No birth record or delayed birth of Mack Amon Powers has been found. The 19 November 1906 birth and the Denison place are tree entries, not a record read for this report. His death on 9 January 1988 is later than the Texas death certificates Ancestry carries, which end in 1982. His own hints on the tree have not been reviewed.
 
 ---
 
@@ -97,11 +256,11 @@ His son’s 2023 death certificate names Mack Amon Powers as the father. A 1962 
 
 **Mother of no. 2. Wife of no. 4.**
 
-Nellie Mae Meeks is named on her son’s 2023 death certificate as his mother, under her name before her first marriage. The tree lists her as born in 1912 and died in 1991. Those years have not been read from a record in this project. Her birth county is not known.
+Nellie Mae Meeks is named on her son’s 2023 death certificate as his mother, under her name before her first marriage. The 1940 census lists Nellie Mae Powers, wife of Mack Powers, age 28, born about 1912 in Texas. The tree lists her death in 1991. That year has not been read from a certificate. Her birth county is not on the census.
 
-**What confirms this.** One record names her: her son’s death certificate. That record does not give her birth, her death, or her parents.
+**What confirms this.** Her son’s death certificate names her as his mother. The 1940 census names her as Mack Powers’s wife and places her birth about 1912 in Texas. Neither record names her parents.
 
-**What is lacking.** Her profile has not been opened. No birth, marriage, or death record of her own has been read. Her parents are unknown. No courthouse can be named until a record gives a county.
+**What is lacking.** No birth, marriage, or death record of her own has been read. The tree names her parents as Truit Meeks, 1889–1957, and Appie Spencer Meeks, 1895–1962. Those profiles have not been checked record by record. A Texas death of 1991 is later than the certificates Ancestry carries through 1982. No courthouse can be named until a record gives a county.
 
 ---
 
@@ -121,21 +280,23 @@ The obituary names three sons, all of Tyler: J. G. (Doc) Powers, Mack A. Powers,
 
 The tree lists four children: Mary Elizabeth (Bess) Fagan, Mack Amon Powers, Mary Eloise Peck, and Rayburn Burnett Powers. The obituary’s J. G. (Doc) Powers and Mrs. Mary Frazier are not reconciled with those four names in this report. No one was added from the obituary.
 
-**What confirms this.** The 1900 census and the 1962 obituary agree that he was born about September 1880, lived in the Waco area, and died in Waco on 11 August 1962. The 1900 census names his mother as Sarah. The obituary names Mack A. Powers as his son.
+His own Texas death certificate has now been read. It is his. He died 11 August 1962 at Providence Hospital in Waco, age 81, born 4 September 1880 in Texas. The certificate names his father as J. T. Powers, birthplace not known, and his mother as Sallie Bird. The informant was Mrs. Mary Frazier. Burial was 13 August 1962 at Tyler Memorial Park. His 1942 draft card gives the same birth, 4 September 1880, in McLennan County, and names M. A. Powers as the person who would always know his address. The McLennan marriage return, read from the image, is for Mr. M. B. Powers and Miss Agnes L. Rains, licensed 10 October 1903 and solemnized 11 October 1903 by A. J. Matthews.
 
-**What is lacking.** His own 1962 death certificate has not been read as his. A death-certificate image already linked on his profile opened, in an earlier look, on a son’s 1979 certificate. The 1920, 1930, and 1940 censuses, the World War II draft card, and the McLennan County marriage to Agnes L. Rains are still unread or unsaved. The 1900 census indexes his father as Jim Powers, age 51, born May 1849 in Georgia. The tree names that father John Thomas Powers, born 28 May 1849 in Georgia. Jim was not created, and the father’s name on the profile was not changed. Until the census handwriting is accepted, or another record states the father’s name, the link from Mark Bird Powers to John Thomas Powers is not finished.
+**What confirms this.** The death certificate, the draft card, the 1900 census, and the obituary agree on a man born in September 1880 who died in Waco on 11 August 1962. The certificate and the 1900 census both name his mother, as Sallie Bird and as Sarah Powers. The obituary and the later censuses name Mack as his son. The marriage return names Agnes L. Rains as his wife.
+
+**What is lacking.** The records were read and not attached. J. T. Powers is initials. The certificate does not spell John Thomas, and it does not say Jim. The 1900 census still indexes the father in that household as Jim Powers. Sallie was not written over Sarah Elizabeth Bird. The father’s birthplace on the 1962 certificate is blank. The link from Mark Bird Powers to John Thomas Powers is supported by the initials and by the household, and it is not finished as a full name.
 
 ---
 
 ## 9. Agnes Rains Powers
 
-**Wife of no. 8 on the tree. Mother of no. 4 on the tree. Not yet documented in this report.**
+**Wife of no. 8. Mother of no. 4, in the censuses of 1920, 1930, and 1940.**
 
-The tree lists Agnes Rains Powers as born in 1883 and died in 1953, the wife of Mark Bird Powers. A marriage index is expected under M. B. Powers and Agnes L. Rains in McLennan County, about 1903. That index has not been opened. The 1920 census index described under no. 8 names a wife Agnes, born in Mississippi. Her profile was not opened, so the birthplace on that profile is not reported here as a fact.
+Her Texas death certificate names Mrs. Agnes Rains Powers. She died 22 January 1953 in Tyler, Smith County, age 69. She was born 20 July 1883 in Mississippi. The certificate names her father as E. L. Rains, born in Mississippi, and her mother as Ellen Steiger, born in Mississippi. No Mississippi county is given. The marriage return described under no. 8 names her as Miss Agnes L. Rains. The 1930 and 1940 censuses list her as the wife of the head, born about 1885 in Mississippi, with both parents born in Mississippi.
 
-**What confirms this.** Nothing gathered for this report is enough to fix her birth, her death, her maiden name on a license, or her parents.
+**What confirms this.** The death certificate states her birth date, her death, her maiden name through her father’s surname, and her parents’ names. The marriage return states the maiden name Agnes L. Rains and the date 11 October 1903. The censuses place her in the household with Mark Bird Powers and their children.
 
-**What is lacking.** Her profile, her death certificate, and the marriage license. A parent search waits until one of those names a father or a county. Her name is not shortened, and a longer middle name used in a son’s obituary is not written over the profile until both spellings are noted.
+**What is lacking.** The certificate and the return were read and not attached. A Mississippi county for her birth, and for her parents, is not on these records. The tree names her father E.I. Rains, born 1858, and her mother Ellen Lord Steiger, 1863–1938. The certificate says E. L. Rains and Ellen Steiger. The initial and the middle name are not resolved. Neither pair of parents is on the tree. A parent search waits until a record names a county. Her name is not shortened.
 
 ---
 
@@ -200,9 +361,9 @@ The family is asked to mark anything in these sketches that conflicts with a rec
 These points are the ones a correction would change:
 
 1. The parents of Bobby Mack Powers Sr. are Mack Amon Powers and Nellie Mae Meeks, as the 2023 certificate states.
-2. Mack Amon Powers is a son of Mark Bird Powers, as the 1962 obituary states. Agnes Rains Powers is his mother on the tree, and that link is not yet on a record read for this report.
-3. Mark Bird Powers died in Waco on 11 August 1962 and was buried at Tyler Memorial Park, as the newspaper states. His mother in the 1900 household is Sarah. His father’s name on that census index is Jim, and the tree says John Thomas.
+2. Mack Amon Powers is a son of Mark Bird Powers and Agnes Rains Powers, as the 1930 and 1940 censuses and the 1962 obituary state. His own 1906 birth record has not been found.
+3. Mark Bird Powers died in Waco on 11 August 1962 and was buried at Tyler Memorial Park, as his death certificate and the newspaper state. The certificate names his father as J. T. Powers and his mother as Sallie Bird. The 1900 census index still says Jim. The tree says John Thomas Powers and Sarah Elizabeth Bird.
 4. John Thomas Powers’s death certificate names his father Thomas Powers and his mother Jane Williams. The tree still lists the father as William J. Powers. Both claims are open.
-5. Polly Ann McCulloch’s parents are taken from an obituary only.
+5. Polly Ann McCulloch’s parents in the obituary are Horace and Arbelle McCulloch. The tree says Horace Chilton McCulloch and Arbelle Smith, and it names the generations above them. Those tree names are on the chart and have not been checked record by record.
 
 A correction, a missing Bible entry, or a family copy of a birth, marriage, or death record can be sent back with the number of the person it concerns.
