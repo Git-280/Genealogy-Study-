@@ -55,7 +55,7 @@ Two record images are filed with the project: the 2023 death certificate of no. 
 
 This is the five-generation chart. Number 1 is the living person who asked for the research. Numbers 2 through 63 are the 62 ancestors through the 3rd great-grandparents. Together that is the chart meant by “all 64.” Number 64 would be a 4th great-grandfather, and that generation is not in this project.
 
-A father’s number is double his child’s. A mother’s number is the father’s number plus one. An arrow in the picture runs from parent to child. A name appears only when a record or the tree already uses it. Three death certificates were read on 3 December 2026 and not attached: Horace Chilton McCulloch in 1944, Arbelle Smith McCulloch in 1947, and Apple Spencer Meeks in 1962. Where a certificate and the tree disagree, both wordings stay. The other McCulloch, Smith, Foster, Robinett, and Meeks names are still tree entries only. The certificate of Agnes Rains Powers says E. L. Rains and Ellen Steiger. The tree says E.I. Rains and Ellen Lord Steiger. Both wordings stay. William J. Powers is the father listed on the tree and is not confirmed.
+A father’s number is double his child’s. A mother’s number is the father’s number plus one. An arrow in the picture runs from parent to child. A name appears only when a record or the tree already uses it. Three death certificates were read on 3 December 2026 and not attached. Horace Chilton McCulloch’s own 1942 draft card was also read. The 1920 census image places Nellie Mae Meeks as the daughter of Truit Meeks and Appie. Her grandson identifies Appie as his grandmother. The 1962 certificate handwriting was read as Apple. The name used here is Appie. Where a certificate and another record disagree, both wordings stay. The other McCulloch, Smith, Foster, Robinett, and Meeks names are still tree entries only. The certificate of Agnes Rains Powers says E. L. Rains and Ellen Steiger. The tree says E.I. Rains and Ellen Lord Steiger. Both wordings stay. William J. Powers is the father listed on the tree and is not confirmed.
 
 ```mermaid
 flowchart TD
@@ -87,14 +87,14 @@ flowchart TD
   n8["8 Mark Bird Powers"]
   n9["9 Agnes Rains Powers"]
   n10["10 Truit Meeks · on the tree"]
-  n11["11 Apple Spencer Meeks · certificate"]
+  n11["11 Appie Spencer Meeks · 1920 census"]
   n12["12 Sam McCulloch · certificate"]
   n13["13 Polly Ann Foster · certificate"]
   n14["14 J. H. Smith · certificate"]
   n15["15 Katie Robinett · certificate"]
   n4["4 Mack Amon Powers"]
   n5["5 Nellie Mae Meeks"]
-  n6["6 Horace Chilton McCulloch · certificate"]
+  n6["6 Horace Chilton McCulloch · card says 1887"]
   n7["7 Arbelle Smith McCulloch · certificate"]
   n2["2 Bobby Mack Powers Sr."]
   n3["3 Polly Ann McCulloch"]
@@ -150,8 +150,8 @@ The picture shows every person whose name is on a record or on the tree. Forty-o
 | 2 | Bobby Mack Powers Sr. | 4 and 5 | Birth certificate. Marriage license, for the county. Attach the 1940 census that lists him under another spelling. |
 | 3 | Polly Ann McCulloch | 6 and 7 | Birth record. Death certificate, public in 2042. Marriage license, same gap as no. 2. |
 | 4 | Mack Amon Powers | 8 and 9 | A birth or delayed birth. The 1906 state index had none. Death certificate of 1988, which is past the Ancestry collection. His own hints, unread. |
-| 5 | Nellie Mae Meeks | 10 and 11 | A birth record that gives a county. Read the records behind the tree parents, Truit Meeks and Appie Spencer Meeks. Her death, listed as 1991, is past the Ancestry collection. |
-| 6 | Horace Chilton McCulloch. Certificate: born 15 July 1885, died 13 January 1944 in Lufkin, Angelina County. The tree says 1887 and a Walker County death. | 12 and 13 | The certificate names his father Sam McCulloch, born New York, and his mother Polly Ann Foster, born Huntsville. The fuller name Samuel, and the spelling McColloch, are still only on the tree. |
+| 5 | Nellie Mae Meeks. The 1920 census lists her as the daughter of Truit and Appie in Waco. The index spells her Nellie May. | 10 and 11 | Her own birth record. The census does not give the day. Her 1991 death is past the Ancestry collection. |
+| 6 | Horace Chilton McCulloch. His 1942 draft card, which he signed, says born 15 July 1887 in Huntsville. The 1944 certificate says 15 July 1885 and a death in Lufkin, Angelina County. The month and day match. The certificate’s age is two years older. | 12 and 13 | The certificate names his father Sam McCulloch, born New York, and his mother Polly Ann Foster, born Huntsville. The 1900 census and the 1917 draft card have not been read. |
 | 7 | Arbelle Smith McCulloch. Certificate: born 15 April 1894, died 19 May 1947 in Huntsville, Walker County, widowed. | 14 and 15 | The certificate names her father J. H. Smith and her mother Katie Robinett, both born in Walker County. The tree’s James Hansford and Emma Kate are fuller than the certificate. |
 
 ### Great-grandparents
@@ -161,7 +161,7 @@ The picture shows every person whose name is on a record or on the tree. Forty-o
 | 8 | Mark Bird Powers | 16 and 17 | Attach the records already read. A record that spells his father’s name in full. The 1900 index still says Jim. |
 | 9 | Agnes Rains Powers | 18 and 19 | A Mississippi county for her birth. The tree names differ from the certificate. Do not start a parent search until a record names that county. |
 | 10 | Truit Meeks. On the tree as the father of no. 5, 1889–1957. | 20 and 21 | Read his profile. The tree lists no parents. |
-| 11 | Apple Spencer Meeks. Her certificate writes Apple, died 26 February 1962 in Austin, Travis County, born about 1895 in Texas. The tree says Appie. | 22 and 23 | The certificate names her father J. Z. Spencer and her mother’s maiden name Sarah Perkins. The tree’s Sarah Hester Spencer is not on that line. |
+| 11 | Appie Spencer Meeks. The 1920 census writes Appie, wife of Truit. Her grandson identifies her as his grandmother. The 1962 certificate handwriting was read as Apple. She died 26 February 1962 in Austin, Travis County. | 22 and 23 | The certificate names her father J. Z. Spencer and her mother’s maiden name Sarah Perkins. The tree’s Sarah Hester Spencer is not on that line. |
 | 12 | Sam McCulloch on his son’s 1944 certificate, birthplace New York. The tree says Samuel McColloch. | 24 and 25 | A record that spells the given name in full, and that chooses McCulloch or McColloch. |
 | 13 | Polly Ann Foster on her son’s 1944 certificate, born Huntsville, Texas. | 26 and 27 | Her own birth, marriage, and death records. |
 | 14 | J. H. Smith on his daughter’s 1947 certificate, born Walker County, Texas. The tree says James Hansford Smith. | 28 and 29 | A record that spells the given name in full. |
@@ -232,9 +232,9 @@ He married Polly Ann McCulloch on 23 December 1954. The county of that marriage 
 
 An obituary states that Polly Ann McCulloch was born 6 May 1933 in Huntsville, Texas, the daughter of Horace and Arbelle McCulloch. It states that she married Bobby Mack Powers Sr. on 23 December 1954 and died 12 December 2017.
 
-**What confirms this.** The obituary is the only account read for this report. An obituary is a lead until the death certificate, or a record made near the birth, is read.
+**What confirms this.** The obituary is the account of her birth, marriage, and death. The 1940 census index lists her, age 6, as the daughter of Horace Mc Culloch and his wife Arbelle in Huntsville, Walker County. Her son identifies her as his mother. The handwriting of that census page has not been read.
 
-**What is lacking.** Her death certificate has not been ordered or read. Texas deaths of 2017 are not public copies until 2042. Her birth record has not been gathered. The county of the marriage is the same gap as under no. 2. Her father’s 1944 certificate and her mother’s 1947 certificate now name those parents. The father’s certificate says he was born in 1885 and died in Lufkin, Angelina County. The tree says 1887 and Walker County. Her mother is Arbelle Smith McCulloch on the 1947 certificate. The tree’s fuller parent names, James Hansford Smith and Emma Kate Robinett, are longer than the J. H. Smith and Katie Robinett on that certificate.
+**What is lacking.** Her death certificate has not been ordered or read. Texas deaths of 2017 are not public copies until 2042. Her birth record has not been gathered. The county of the marriage is the same gap as under no. 2. The 1940 census index lists Polly Ann Mc Culloch, age 6, daughter, in the Huntsville household of Horace Mc Culloch and his wife Arbelle. That page’s handwriting has not been read. Her father’s 1942 draft card says he was born 15 July 1887 in Huntsville. His 1944 death certificate says 15 July 1885 and a death in Lufkin, Angelina County. Both dates stay. Her mother’s 1947 certificate names J. H. Smith and Katie Robinett. The tree’s James Hansford Smith and Emma Kate Robinett are longer than those names.
 
 ---
 
@@ -258,9 +258,9 @@ His son’s 2023 death certificate names Mack Amon Powers as the father. A 1962 
 
 Nellie Mae Meeks is named on her son’s 2023 death certificate as his mother, under her name before her first marriage. The 1940 census lists Nellie Mae Powers, wife of Mack Powers, age 28, born about 1912 in Texas. The tree lists her death in 1991. That year has not been read from a certificate. Her birth county is not on the census.
 
-**What confirms this.** Her son’s death certificate names her as his mother. The 1940 census names her as Mack Powers’s wife and places her birth about 1912 in Texas. Neither record names her parents.
+**What confirms this.** Her son’s death certificate names her as his mother. The 1940 census names her as Mack Powers’s wife and places her birth about 1912 in Texas. The 1920 census lists her, age 8, as the daughter of Truit Meek and his wife Appie in Waco. Her son identifies Appie as his grandmother.
 
-**What is lacking.** No birth, marriage, or death record of her own has been read. The tree lists her birth as 5 February 1912 in McGregor, McLennan County, and her death as 9 April 1991 in Collin County. Those places are tree entries. A Texas death of 1991 is later than the certificates Ancestry carries through 1982. Her mother’s 1962 certificate names the mother as Apple Spencer Meeks and names that mother’s parents as J. Z. Spencer and Sarah Perkins. Truit Meeks’s own certificate was not found in this pass.
+**What is lacking.** No birth record of her own has been read. The 1920 census lists Nellie May Meek, age 8, daughter of Truit Meek and his wife Appie, in Waco, McLennan County. The family name is Nellie Mae Meeks. The index misread Appie as Affice and Meeks as Meek. Her grandson identifies Appie as his grandmother. The tree lists a birth of 5 February 1912 in McGregor and a death of 9 April 1991 in Collin County. Those day and death places are tree entries. A Texas death of 1991 is later than the certificates Ancestry carries through 1982. Appie’s 1962 certificate names her parents as J. Z. Spencer and Sarah Perkins. Truit Meeks’s own certificate was not found in this pass.
 
 ---
 
@@ -364,6 +364,6 @@ These points are the ones a correction would change:
 2. Mack Amon Powers is a son of Mark Bird Powers and Agnes Rains Powers, as the 1930 and 1940 censuses and the 1962 obituary state. His own 1906 birth record has not been found.
 3. Mark Bird Powers died in Waco on 11 August 1962 and was buried at Tyler Memorial Park, as his death certificate and the newspaper state. The certificate names his father as J. T. Powers and his mother as Sallie Bird. The 1900 census index still says Jim. The tree says John Thomas Powers and Sarah Elizabeth Bird.
 4. John Thomas Powers’s death certificate names his father Thomas Powers and his mother Jane Williams. The tree still lists the father as William J. Powers. Both claims are open.
-5. Polly Ann McCulloch’s father’s certificate names Sam McCulloch and Polly Ann Foster. Her mother’s certificate names J. H. Smith and Katie Robinett. The tree uses longer names, and it dates Horace’s birth in 1887 and his death in Walker County. The certificate says 15 July 1885 and Lufkin, Angelina County.
+5. Horace Chilton McCulloch’s 1942 draft card says he was born 15 July 1887 in Huntsville. His 1944 death certificate says 15 July 1885 and a death in Lufkin. The month and day match. The year is still open. His certificate names Sam McCulloch and Polly Ann Foster. Arbelle’s certificate names J. H. Smith and Katie Robinett. The tree’s longer names are not on those certificates. E. L. Rains and E.I. Rains, and William J. Powers and Thomas Powers, stay open.
 
 A correction, a missing Bible entry, or a family copy of a birth, marriage, or death record can be sent back with the number of the person it concerns.
