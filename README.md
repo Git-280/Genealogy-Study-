@@ -26,10 +26,12 @@ The Powers line, each man and his wife. The long report, with the records, is sa
 
 **John Thomas Powers.** Born 28 May 1849 in Georgia. Died 6 May 1928 in Waco. A carpenter. He married Sarah Elizabeth Bird on 19 October 1876 in McLennan County and was buried at Greenwood Cemetery in Waco. His death certificate names his father as Thomas Powers and his mother as Jane Williams, both born in Georgia.
 
-**Sarah Elizabeth Bird.** Born 17 June 1858 in McLennan County, Texas. Died 19 July 1937 in Waco. Wife of John Thomas Powers and mother of Mark Bird Powers. She was buried at Greenwood Cemetery.
+**Sarah Elizabeth Bird.** Born 17 June 1858 in McLennan County, Texas. Died 19 July 1937 in Waco. Wife of John Thomas Powers and mother of Mark Bird Powers. She was buried at Greenwood Cemetery. Her father was Mark B. Bird, born in North Carolina. The family tree gives him as Marcus (Mark) B. Bird, 28 June 1818 to 23 June 1892. A compiled account places that death at East Waco. A 1870 census east of the Brazos uses his name. No Bird older than him has been found, and no North Carolina county is named.
 
 ## William J. Powers and Jane Williams
 
 **William J. Powers.** The father listed on the family tree for John Thomas Powers. Born 2 September 1828 in South Carolina. Died 5 September 1865.
 
-**Jane Williams.** Born in 1819 in Tattnall County, Georgia. Died 12 December 1895 in McLennan County, Texas. She married in Muscogee County, Georgia, on 17 December 1843, and lived in Muscogee County and at Cusseta before the family came to Texas.
+**Jane Williams.** Born in 1819 in Tattnall County, Georgia. Died 12 December 1895 in McLennan County, Texas. She married in Muscogee County, Georgia, on 17 December 1843.
+
+The family was in McNorton’s District, Muscogee County, Georgia, in 1850, and at Cusseta, Chattahoochee County, Georgia, in 1860. John Thomas Powers was in McLennan County, Texas, by his marriage on 19 October 1876, and the 1880 census places him there. The record of the trip itself, and the year of it, has not been found.
