@@ -1,6 +1,6 @@
 # The Powers family
 
-The Powers line, each man and his wife. The long report, with the records, is saved as [Research Report 12.3.2026](Research%20Report%2012.3.2026.md).
+The Powers line, each man and his wife, and Mack Amon Powers’s brothers and sister. The long report, with the records, is saved as [Research Report 12.3.2026](Research%20Report%2012.3.2026.md).
 
 ---
 
@@ -15,6 +15,18 @@ The Powers line, each man and his wife. The long report, with the records, is sa
 **Mack Amon Powers.** Born 19 November 1906 in Denison, Grayson County, Texas. Died 9 January 1988. Son of Mark Bird Powers and Agnes Rains Powers. He grew up with his parents in Bosque County and later in Waco. His father’s obituary names him, Mack A. Powers, of Tyler.
 
 **Nellie Mae Meeks.** Born 5 February 1912 in McGregor, Texas. Died 9 April 1991. Wife of Mack Amon Powers and mother of Bobby Mack Powers Sr. She grew up in Waco.
+
+## Mack Amon’s brothers and sister
+
+In 1920, near Kopperl in Bosque County, the household of M. B. Powers and Agnes Powers included a son Golden, age 15, a son Mack, age 13, and a daughter Mary, age 9. Rayburn was born later that year.
+
+**James Golden Powers**, called Doc. Born in 1904. The draft card he signed says 16 February 1904, in Denison, Grayson County, Texas. His death certificate says 16 December 1904, in Texas. He died 14 May 1979 in Tyler, Smith County, age 74. The certificate names his father Mark Bird Powers and his mother Agnes Rains. He was a construction contractor and a Navy veteran of World War II. His card notes a discharge on 6 July 1945. He was buried at Tyler Memorial Park on 16 May 1979. The informant was his wife, Mrs. Mary Powers.
+
+He married Miss Mary Elizabeth Fagan in Tyler. The license was issued 12 December 1939. They were married 16 December 1939 by Marshall T. Steel. The return was recorded 20 December 1939. On his draft card she is Mrs. Mary Elizabeth Powers. The family tree lists Mary Elizabeth (Bess) Fagan among the children and gives her the dates 16 December 1904 and 14 May 1979. Those dates are his. She is his wife.
+
+**Mary Elouise Powers.** Born 22 November 1910 at Elm Mott, McLennan County, Texas. A 1968 amendment of her birth certificate names her father Mark Bird Powers and her mother Agnes Powers. The original lines read Bird Powers and Egnese Powers. Her brother James Golden Powers signed the affidavit on 24 April 1968 in Smith County, and it was filed 22 May 1968. The family tree records her marriage to Gordon Peck on 24 January 1973 in Anderson County, from the Texas marriage index. That index has no image, and the index line has not been read. Her father’s 1962 obituary names the daughter as Mrs. Mary Frazier of Waco. Mary Elouise’s records use Powers, and the tree uses Peck. The tree gives her death as 21 September 2007 in Pittsburgh, from a burial index that has not been opened.
+
+**Rayburn Burnett Powers.** The family tree gives his birth as 22 August 1920 at Kopperl, Bosque County, Texas, and his death as 5 June 2011 in Tyler. The 1930 census lists him as Rayburn B. Powers, age 9. The 1940 census indexes him as Bennette, age 19. In the 1950 census of Tyler he is R. Burnett Powers, age 29, married, secretary-treasurer of a lumber company. His wife on that census is Bertha J. Powers, age 26. The tree names her Bertha Jean Powers, born 28 June 1923 in Waco, and died 9 January 2011 in Tyler. Those two death dates are on the tree, with an obituary citation and a burial index. Those pages have not been opened. They were already married when the 1950 census was taken. A marriage date has not been found. His father’s obituary names him R. B. Powers of Tyler.
 
 ## Mark Bird Powers and Agnes Rains
 
